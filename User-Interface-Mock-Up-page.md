@@ -12,3 +12,16 @@
 <img width="331" alt="s3" src="https://user-images.githubusercontent.com/82149070/176967560-63818c01-00df-4679-83fb-423ef9fe622a.png">
 
 
+
+
+# Update a record page
+<img width="339" alt="s4" src="https://user-images.githubusercontent.com/82149070/176967634-1ffbf64c-be10-40b2-9cb7-0e95e3604f0a.png">
+
+
+
+ # View record page 
+<img width="350" alt="4" src="https://user-images.githubusercontent.com/82149070/176967601-44d033dc-eaed-49ac-ba6b-d1d624da36ca.png">
+
+
+
+

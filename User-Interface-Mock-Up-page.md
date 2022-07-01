@@ -24,4 +24,12 @@
 
 
 
+ # Update a record page 
+<img width="339" alt="s4" src="https://user-images.githubusercontent.com/82149070/176967634-1ffbf64c-be10-40b2-9cb7-0e95e3604f0a.png">
 
+
+
+
+
+# Delete a record page 
+<img width="351" alt="6" src="https://user-images.githubusercontent.com/82149070/176967669-ebd2246a-faf1-4cea-80de-05281296bade.png">

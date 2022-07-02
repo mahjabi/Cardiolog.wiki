@@ -14,7 +14,7 @@
 
 .Worked on README.md file
 
-.Contributed in implementing the application design
+.Contributed in application design in android studio
 
 
 

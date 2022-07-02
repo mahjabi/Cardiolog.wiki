@@ -6,13 +6,15 @@
 
 .Created Story Board Sequence
 
+.Created User Interface Mockup
+
 .Created and worked on the Wiki pages
 
 .Created a To-do, in progress and done list
 
 .Worked on README.md file
 
-.Contributed in implementing application design
+.Contributed in implementing the application design
 
 
 
@@ -22,7 +24,9 @@
 
 .Contributed in UI Designs
 
-.Created User Interface Mock up
+.Contributed to UML Class Diagram
+
+.Contributed to User Interface Mockup
 
 .Implemented Splash Screen Activity, Home Activity in android studio
 

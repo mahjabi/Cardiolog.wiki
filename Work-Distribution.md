@@ -4,8 +4,6 @@
 
 .Created UML Class Diagram
 
-.Created User Interface Mock up
-
 .Created Story Board Sequence
 
 .Created and worked on the Wiki pages
@@ -23,6 +21,8 @@
 .Created project on android studio
 
 .Contributed in UI Designs
+
+.Created User Interface Mock up
 
 .Implemented Splash Screen Activity, Home Activity in android studio
 

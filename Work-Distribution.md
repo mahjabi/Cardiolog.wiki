@@ -42,4 +42,4 @@
 
 .implemented history activity, added database sqlite
 
-
+. contributed in javadoc

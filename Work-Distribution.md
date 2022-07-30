@@ -34,7 +34,7 @@
 
 .Contributed to User Interface Mockup
 
-.Implemented Splash Screen Activity, Home Activity in android studio
+.Implemented Splash Screen Activity, Home Activity,Inout fragment,Update fragment in android studio
 
 .Implemented History page, update and deleting history page in android studio
 
